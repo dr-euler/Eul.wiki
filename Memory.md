@@ -1,1 +1,1 @@
-The only memory structure in Eul is stack. As in any other stack baded languages, you can push, pop, swap items on the stack. There are also other operations.
+The only memory structure in Eul is stack. As in any other stack baded languages, you can push, pop, swap items on the stack. There are also other operations. Every item on the stack is stored as unsigned 32 bit integer.
