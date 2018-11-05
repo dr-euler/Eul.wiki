@@ -1,0 +1,1 @@
+The only memory structure in Eul is stack. As in any other stack baded languages, you can push, pop, swap items on the stack. There are also other operations.
