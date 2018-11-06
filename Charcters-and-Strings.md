@@ -11,6 +11,11 @@ Strings are also ended if end of file is encountered.
 
 So, `hello'` and `hello` are equivalent.
 
+# Escaping single quotes and backslashes
+To escape special characters use backslashes.
+
+For exaple, `\'` and `\\` outputs `'` and `\` accordingly.
+
 # Characters in memory
 Characters are stoed as their UTF-8 values in memory.
 
