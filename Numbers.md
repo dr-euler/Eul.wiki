@@ -1,5 +1,5 @@
 # Pushing numbers
-To push a number onto stack just write that number in source code. Whenever interpreter sees non-number character it pushes the number it previously read onto stack.
+To push a number onto stack just write that number in the source code. Whenever interpreter sees non-number character it pushes the number it previously read onto stack.
 
 For exapmle, `45.` pushes 45 onto stack. To seperate two numbers put a `.` between them.
 
