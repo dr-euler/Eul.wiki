@@ -9,7 +9,7 @@
 | - | Pops first two elements, substracts them, and pushes result. |
 | * | Pops first two elements, multiplies them, and pushes result. |
 | / | Pops first two elements, divides the second by the first, and pushes result. |
-| % | Pops first two elements, divides the second by the firs, and pushes remeinder. |
+| % | Pops first two elements, divides the second by the first, and pushes remeinder. |
 | > | Pops first two elements and pushes 1 if the second is greater, 0 if not. |
 | < | Pops first two elements and pushes 1 if second is smaller, 0 if not. |
 | = | Pops first two elements and pushes 1 if they are equal, 0 if not. |
