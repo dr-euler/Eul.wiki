@@ -22,5 +22,5 @@
 | _ | Swaps first two elements. |
 | # | Pops first element, converts each of its digits into their UTF-8 values, and pushes these values. Basically, converts interger into string. |
 | @ | Pops specified number (by the value of first element) of elements, reads them as digits, and pushes all digits together to form an interger. Basically, converts string to interger. Also pops first element. |
-| . | Does not have specified behavior. Used as seperator between intergers. |
+| . | Used as a separator between to integer literals. Pushes an integer when coming directly after it, does nothing otherwise. |
 | ; | If used at the beginning of program turns debugging mode on. |
