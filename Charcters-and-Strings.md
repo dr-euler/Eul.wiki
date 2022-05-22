@@ -3,7 +3,7 @@ Strings in Eul are similar to other languages. To push a string, write it surrou
 
 For example, `'hello'` pushes charcters `h`, `e`,  `l`, `l` and `o`.
 
-Some characters, such as letters and unused alphanumeric characters, can only be used in strings. So, if those characters are used, string is implicitly started.
+Some characters, such as letters and unused alphanumeric characters, can only be used in strings. So, if those characters are used, a string is implicitly started.
 
 For example, `'hello'` and `hello'` are equivalent.
 
